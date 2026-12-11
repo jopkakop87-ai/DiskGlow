@@ -1,0 +1,5 @@
+pywebview
+psutil
+send2trash
+pillow
+pyinstaller

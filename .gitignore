@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+dist/
+
+# Python bytecode
+__pycache__/
+
+# PyInstaller spec
+*.spec
+
+# Local app settings
+settings.json
